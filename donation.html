@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>donation</title>
+  <style>
+    
+.donation-list { display:flex; gap:12px; flex-direction:column; }
+    .donation-row { display:flex; gap:12px; align-items:center; justify-content:space-between; padding:10px; border-radius:8px; background:#fffdf8; border:1px dashed #e7e0d3; }
+    .qr { width:170px; height:170px; object-fit:cover; border-radius:8px; border:8px solid #fff; box-shadow:0 8px 24px rgba(0,0,0,0.06); }
+    
+  </style>
+</head>
+
+<body>
+    <a href="index.html">Home</a>
+  
+   <section id="donate" aria-labelledby="donate-heading">
+      <h3 id="donate-heading">Donations — Cows & Essentials</h3>
+      <p class="muted">Support cow seva, annadanam, and temple essentials. Suggested donation items listed below.</p>
+
+      <div class="donation-list" style="margin-top:12px;">
+        <div class="donation-row">
+          <div>
+            <strong>Cow donation (Go-seva)</strong>
+            <div class="muted">Sponsor cow care — includes feed & veterinary support</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-weight:800; font-size:1.05rem;">₹ 20,000</div>
+            <small class="muted">One-time suggested</small>
+          </div>
+        </div>
+
+        <div class="donation-row">
+          <div>
+            <strong>Annadanam / Food essentials</strong>
+            <div class="muted">Rice, oil, dals, spices — recurring or one-time</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-weight:800; font-size:1.05rem;">₹ 2,000</div>
+            <small class="muted">Per month suggestion</small>
+          </div>
+        </div>
+
+        <div class="donation-row" style="align-items:center;">
+          <div>
+            <strong>Temple essentials</strong>
+            <div class="muted">Lamp oil, flowers, puja items</div>
+          </div>
+
+          <!-- QR code placeholder -->
+          <div style="display:flex;flex-direction:column;align-items:center;">
+            <img src="assets/images/qr.png" alt="Pay QR" class="qr" />
+            <<img src="" alt="">
+            <small class="muted">Scan to pay (replace <code>assets/images/qr.png</code> with your QR)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+</body>
+
+</html>

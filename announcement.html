@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Announcement</title>
+  <style>
+form { display:flex; gap:10px; flex-direction:column; max-width:640px; }
+    input, textarea, select { padding:10px; border-radius:8px; border:1px solid #dedede; font-size:1rem; }
+    .muted { color:#666; font-size:.95rem; }
+  </style>
+</head>
+
+<body>
+<a href="index.html">Home</a>
+  
+<section id="announcements" aria-labelledby="announcements-heading">
+  <h3 id="announcements-heading">Announcements</h3>
+  
+  <article style="margin-top:8px;">
+    <h4>Akshar Abhyasamu — Program Details</h4>
+    <p>
+      <strong>Program:</strong> Akshar Abhyasamu<br />
+      <strong>Duration:</strong> Starts <strong>9th September</strong>, culminating on <strong>29th September</strong>.<br />
+      <strong>Timings:</strong> Daily practice sessions at 6:30 AM and 6:30 PM (example — modify as needed).
+    </p>
+    
+    <p>
+      Devotees who wish to register their <strong>Gotra Namamu</strong> for the Akshar Abhyasamu should:
+    </p>
+    <ol>
+      <li>Pay registration fee of <strong>₹ 1,000</strong> via the QR code below.</li>
+      <li>After payment, submit the registration form with your full name, contact, and Gotra.</li>
+    </ol>
+    
+    <!-- QR code again -->
+    <div style="display:flex;gap:12px;align-items:center;margin-top:12px;">
+      <img src="assets/images/qr.png" alt="QR for registration" class="qr" />
+      <div>
+        <form id="registrationForm" onsubmit="submitRegistration(event)">
+          <label class="muted">Full name</label>
+          <input id="regName" required placeholder="e.g. Venu Gopal" />
+          <label class="muted">Phone / Contact</label>
+          <input id="regPhone" required placeholder="e.g. 98XXXXXXXX" />
+          <label class="muted">Gotra Namamu</label>
+          <input id="regGotra" required placeholder="e.g. Bharadwaj" />
+          <button class="btn" type="submit" style="margin-top:8px; width:160px;">Submit Registration</button>
+          <div id="regMsg" style="margin-top:8px;color:green;font-weight:700;"></div>
+        </form>
+      </div>
+    </div>
+    
+    <p class="muted" style="margin-top:8px;">Note: Replace the QR image file <code>assets/images/qr.png</code> with your actual payment QR.</p>
+  </article>
+</section>
+</body>
+
+</html>

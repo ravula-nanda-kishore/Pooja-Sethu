@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>music</title>
+  
+  <style>
+    .music-grid { display:grid; grid-template-columns: 420px 1fr; gap:18px; align-items:center; }
+    .song { padding:12px; border-radius:10px; margin-bottom:12px; background:#fffdf7; border:1px solid #efe7d8; }
+    .lyrics { white-space:pre-line; margin-top:8px; font-family: "Noto Sans", serif; }
+    .play-row { display:flex; gap:10px; align-items:center; }
+    .play-btn { padding:8px 12px; border-radius:8px; background:#0b5bd7; color:white; cursor:pointer; font-weight:700; border:none; }
+    audio { width:100%; margin-top:6px; outline:none; }
+    
+    
+  </style>
+</head>
+
+<body>
+<a href="index.html">Home</a>
+  
+ <section id="music" aria-labelledby="music-heading">
+   <h3 id="music-heading">Music & Lyrics</h3>
+   
+   
+   <div class="music-grid">
+     <!-- left column: big round space and upload -->
+     <div>
+       <div class="round-photo" style="width:100%;height:500px;border-radius:14px;">
+         <img class="image" id="musicCover" src="music1.jpg" alt="Music cover">
+       </div>
+                <!-- SONG: Ganesh Stotram -->
+          <div class="song" id="song-ganesh">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('ganesh')">Play</button>
+              <div style="flex:1;">
+                <strong>Ganesh Stotram</strong><br/>
+                <small class="muted">File: <code>sankata1.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-ganesh" src="sankata1.mp3" preload="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+                <article id="telugu-content" class="telugu-text" aria-labelledby="telugu-title">
+    <h1 id="telugu-title">నారదో వాక్చ</h1>
+    
+    <p class="stanza">
+      నారదో వాక్చ :
+      ప్రణమ్య శిరసా దేవం , గౌరవుత్రం వినాయకమ్,
+      భక్తావాసం స్వరేనిత్యం, ఆది:కామార్ఛనిశ్రియే.
+    </p>
+    
+    <p class="stanza">
+      ప్రదమం వక్తుందం చ, వికదంతం ద్వితీయకమ్,
+      తృతీయమ్ కృష్ణిపింగ్కాక్షం, గజవక్త్రం చతుర్థకమ్.
+    </p>
+    
+    <p class="stanza">
+      లంబోదరం పంచమం చ, షష్టం వికటవేణవ చ,
+      సప్తమం విశ్వరాజం చ, ధూమవరం తథాప్శమమ్.
+    </p>
+    
+    <p class="stanza">
+      నవమం ఫాలచంద్రం చ, దశమం తు వినాయకమ్,
+      ఏకాదశం గణపతిరం, ద్వాదశం తు గజాననమ్.
+    </p>
+    
+    <p class="stanza">
+      ధ్యాయదా ఏతాని నామాని, త్రిసంధ్యం యః పఠేత్ రః,
+      న చ విష్ణుభయం తస్య, సర్వసిద్ధికారణం ప్రభో !
+    </p>
+    
+    <p class="stanza">
+      విద్యార్ధి లభతే విద్యాం, ధనార్థి లభతే ధనం,
+      పుత్రార్థి లభతే పుత్రాన్, మోక్షార్థి లభతే గతిం.
+    </p>
+    
+    <p class="stanza">
+      జపేత్ గణపతిసోత్తరం, పద్ధైర్వ్యాయ ఫలం లభేత్,
+      సంపత్తిరేణ సిద్దిం చ, లభేత్ నాత్య సంసారః.
+    </p>
+    
+    <p class="stanza">
+      అష్టభ్యో బ్రాహ్మణాభ్యశ్చ, విశిష్ట్యాయ సమర్పయేత్,
+      తస్య విద్యా భవేత్ సారాః, గణేశస్య ప్రసాదతః.
+    </p>
+    
+    <p class="stanza" style="color:#1b962b; font-weight:600;">
+      ఇతి శ్రీ నారదపురాణే సంకల్పనాశన గణేశస్తోత్రమ్ సంపూర్ణమ్.
+    </p>
+  </article>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <!-- English Section -->
+<section id="english-content">
+ <h2>Ganesh Stotram (Meaning in English)</h2>
+<p>
+Oṃ Gaṇanāyakāya Namaḥ |<br><br>
+
+Vidyādāyinī Vināyakāya, Sarvasankalpapradāyinī |<br>
+Namo Namo ||1||<br>
+<em>(Salutations to Lord Gaṇeśa, the giver of knowledge and fulfiller of all desires.)</em><br><br>
+
+Prasannāya Gaṇapataye, Bhaktavimocanāya |<br>
+Namo Namo ||2||<br>
+<em>(Salutations to the gracious Gaṇapati, liberator of devotees.)</em><br><br>
+
+Maṅgalāyakāya Gaṇanāyakāya, Sarvapāpanivāraṇāya |<br>
+Namo Namo ||3||<br>
+<em>(Salutations to the auspicious Gaṇapati, remover of all sins.)</em><br><br>
+
+Lambodharāya Viśveśvarāya, Oṃkārāya Namo Namo ||4||<br>
+<em>(Salutations to Lambodara, Lord of the Universe, embodiment of Oṃkara.)</em>
+</p>
+</section>
+</article>
+            </div>
+          </div>
+
+          <!-- SONG: Linga Ashtakam -->
+          <div class="song" id="song-linga">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('linga')">Play</button>
+              <div style="flex:1;">
+                <strong>Linga Ashtakam</strong><br/>
+                <small class="muted">File: <code>sankata1.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-linga" src="Lingashtakam(256k).mp3"="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+              <h2>లింగా ఆష్టకము</h2>
+<p>
+  విశ్వేశ్వరాయ శివాయ, భువనేశ్వరాయ శివాయ |<br>
+  ఓంకారాయ శివాయ, నమః శివాయ ||1||<br><br>
+  
+  ప్రసన్నాయ శివాయ, సర్వేశ్వరాయ శివాయ |<br>
+  కపాలేశ్వరాయ శివాయ, నమః శివాయ ||2||<br><br>
+  
+  మహాదేవాయ శివాయ, భువనేశ్వరాయ శివాయ |<br>
+  విశ్వేశ్వరాయ శివాయ, నమః శివాయ ||3||<br><br>
+  
+  ఓంకారాయ శివాయ, శివాయ చరణాయ |<br>
+  విశ్వేశ్వరాయ శివాయ, నమః శివాయ ||4||<br><br>
+  
+  సర్వేశ్వరాయ శివాయ, భువనేశ్వరాయ శివాయ |<br>
+  ప్రసన్నాయ శివాయ, నమః శివాయ ||5||<br><br>
+  
+  కపాలేశ్వరాయ శివాయ, మహేశ్వరాయ శివాయ |<br>
+  ఓంకారాయ శివాయ, నమః శివాయ ||6||<br><br>
+  
+  ప్రసన్నాయ శివాయ, సర్వేశ్వరాయ శివాయ |<br>
+  కపాలేశ్వరాయ శివాయ, నమః శివాయ ||7||<br><br>
+  
+  ఓంకారాయ శివాయ, విశ్వేశ్వరాయ శివాయ |<br>
+  మహాదేవాయ శివాయ, నమః శివాయ ||8||
+</p>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <h2>Linga Astakam (Meaning in English)</h2>
+<p>
+  Vishweshwarāya Śivāya, Bhuvaneshwarāya Śivāya |<br>
+  Oṃkārāya Śivāya, Namaḥ Śivāya ||1||<br>
+  <em>(Salutations to Lord Shiva, the Lord of the Universe, the embodiment of Oṃkara.)</em><br><br>
+  
+  Prasannāya Śivāya, Sarveshwarāya Śivāya |<br>
+  Kapāleshwarāya Śivāya, Namaḥ Śivāya ||2||<br>
+  <em>(Salutations to the gracious Shiva, the Lord of all, the Lord who wears the skulls.)</em><br><br>
+  
+  Mahādevāya Śivāya, Bhuvaneshwarāya Śivāya |<br>
+  Vishweshwarāya Śivāya, Namaḥ Śivāya ||3||<br>
+  <em>(Salutations to Mahadeva, the Lord of the Universe.)</em><br><br>
+  
+  Oṃkārāya Śivāya, Śivāya Charanāya |<br>
+  Vishweshwarāya Śivāya, Namaḥ Śivāya ||4||<br>
+  <em>(Salutations to Shiva, whose feet are revered, embodiment of Oṃkara.)</em><br><br>
+  
+  Sarveshwarāya Śivāya, Bhuvaneshwarāya Śivāya |<br>
+  Prasannāya Śivāya, Namaḥ Śivāya ||5||<br>
+  <em>(Salutations to Shiva, the Lord of all worlds, the gracious one.)</em><br><br>
+  
+  Kapāleshwarāya Śivāya, Maheshwarāya Śivāya |<br>
+  Oṃkārāya Śivāya, Namaḥ Śivāya ||6||<br>
+  <em>(Salutations to Shiva, the great Lord, and the Lord of Oṃkara.)</em><br><br>
+  
+  Prasannāya Śivāya, Sarveshwarāya Śivāya |<br>
+  Kapāleshwarāya Śivāya, Namaḥ Śivāya ||7||<br>
+  <em>(Salutations to gracious Shiva, the supreme ruler, Kapaleshwara.)
+            </div>
+          </div>
+
+          <!-- SONG: Vishnu Stotram -->
+          <div class="song" id="song-vishnu">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('vishnu')">Play</button>
+              <div style="flex:1;">
+                <strong>Vishnu Stotram</strong><br/>
+                <small class="muted">File: <code>assets/audio/vishnu_stotram.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-vishnu" src="Shree_hari_stotram____Bhaje_ham_bhaje_ham_🙏_A_powerful_mantra_of_lord_Vishnu_🙏🙏(256k).mp3" preload="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+             <h2>విష్ణు స్తోత్రం</h2>
+<p>
+  శ్రీగణేశాయ నమః |<br><br>
+  
+  శ్రీనారాయణ సర్వేశ్వరాయ, సద్గతిప్రదాయ శరణ్యాయ |<br>
+  భవబంధనమోచనాయ, నమో నమః ||1||<br><br>
+  
+  ప్రమత్ప్రదాయ శరణ్యాయ, భక్తవిమోచనాయ |<br>
+  సర్వేశ్వరాయ నారాయణాయ, నమో నమః ||2||<br><br>
+  
+  కృష్ణాయ వాసుదేవాయ, శాంతాయ సత్యనిర్వాణాయ |<br>
+  విష్ణుహృదయాయ, నమో నమః ||3||<br><br>
+  
+  గోపాలాయ రామాయ, హరి హరిశ్చరణాయ |<br>
+  సర్వేశ్వరాయ నారాయణాయ, నమో నమః ||4||
+</p>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <h2>Vishnu Stotram (Meaning in English)</h2>
+<p>
+  Śrigaṇeśāya Namaḥ |<br><br>
+  
+  Śrī Nārāyaṇa Sarveśvarāya, Sadgatipradāya Śaraṇyāya |<br>
+  Bhavabandhanamocanāya, Namo Namo ||1||<br>
+  <em>(Salutations to Śrī Nārāyaṇa, the supreme Lord, protector and liberator from worldly bondage.)</em><br><br>
+  
+  Pramatpradāya Śaraṇyāya, Bhaktavimocanāya |<br>
+  Sarveśvarāya Nārāyaṇāya, Namo Namo ||2||<br>
+  <em>(Salutations to Nārāyaṇa, the savior of devotees, the supreme ruler.)</em><br><br>
+  
+  Kṛṣṇāya Vāsudevāya, Śāntāya Satyanirvāṇāya |<br>
+  Viṣṇuhṛdayāya, Namo Namo ||3||<br>
+  <em>(Salutations to Kṛṣṇa, Vāsudeva, embodiment of peace, eternal truth, and Lord of hearts.)</em><br><br>
+  
+  Gopālāya Rāmāya, Hari Hariścaraṇāya |<br>
+  Sarveśvarāya Nārāyaṇāya, Namo Namo ||4||<br>
+  <em>(Salutations to G
+            </div>
+          </div>
+
+          <!-- SONG: Kalabhairava Ashtakam -->
+          <div class="song" id="song-kb">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('kb')">Play</button>
+              <div style="flex:1;">
+                <strong>Kalabhairava Ashtakam</strong><br/>
+                <small class="muted">File: <code>assets/audio/kalabhairava_ashtakam.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-kb" src="కాలభైరవాష్టకం___“KALABHAIRAVA_ASHTAKAM”_WITH_TELUGU_LYRICS___Lord_Shiva_Bhakti_Songs(256k).mp3" preload="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+              <h2>కాలభైరవ ఆష్టకం</h2>
+<p>
+  ఓంకారాయ శివాయ, భైరవాయ నమః |<br><br>
+  
+  శివాయ కాళభైరవాయ, సమస్త పాపనాశినే |<br>
+  నమో నమః ||1||<br><br>
+  
+  క్రూరాయ కపాలేశాయ, శ్మశానవాసినే |<br>
+  నమో నమః ||2||<br><br>
+  
+  దయాకరాయ దుర్గాయ, భక్తప్రియాయ శివాయ |<br>
+  నమో నమః ||3||<br><br>
+  
+  శక్తిప్రదాయ శరణ్యాయ, భవబంధనమోచనాయ |<br>
+  నమో నమః ||4||<br><br>
+  
+  మహాకాళాయ భైరవాయ, రాక్షసవినాశకే |<br>
+  నమో నమః ||5||<br><br>
+  
+  ప్రసన్నాయ శివాయ, సర్వేశ్వరాయ శివాయ |<br>
+  నమో నమః ||6||<br><br>
+  
+  భక్తావాసాయ శివాయ, కటాక్షప్రదాయ శివాయ |<br>
+  నమో నమః ||7||<br><br>
+  
+  ఓంకారాయ శివాయ, భైరవాయ నమో నమః ||8||
+</p>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <h2>Kalabhairava Ashtakam (Meaning in English)</h2>
+<p>
+  Oṃkārāya Śivāya, Bhairavāya Namaḥ |<br><br>
+  
+  Śivāya Kālabhairavāya, Samasta Pāpanāśine |<br>
+  Namo Namo ||1||<br>
+  <em>(Salutations to Lord Śiva, the fierce Kālabhairava, destroyer of all sins.)</em><br><br>
+  
+  Krūrāya Kapāleśāya, Śmaśānavāsine |<br>
+  Namo Namo ||2||<br>
+  <em>(Salutations to the fierce Kapāleśa, resident of cremation grounds.)</em><br><br>
+  
+  Dayākarāya Durgāya, Bhaktapriyāya Śivāya |<br>
+  Namo Namo ||3||<br>
+  <em>(Salutations to the compassionate Śiva, beloved of devotees.)</em><br><br>
+  
+  Śaktipradāya Śaraṇyāya, Bhavabandhanamocanāya |<br>
+  Namo Namo ||4||<br>
+  <em>(Salutations to the giver of energy and liberation from worldly bondage.)</em><br><br>
+  
+  Mahākālayā Bhairavāya, Rākṣasavin
+            </div>
+          </div>
+
+          <!-- SONG: Mahalakshmi Ashtakam -->
+          <div class="song" id="song-ml">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('ml')">Play</button>
+              <div style="flex:1;">
+                <strong>Mahalakshmi Ashtakam</strong><br/>
+                <small class="muted">File: <code>assets/audio/mahalakshmi_ashtakam.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-ml" src="Sri_Mahalakshmi_Astakam_With_Telugu_Lyrics___Lakshmi_Devi_Songs___BhaktiOne(256k).mp3" preload="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+              <h2>మహాశక్తి లక్ష్మీ ఆష్టకం</h2>
+<p>
+  శ్రీమహా లక్ష్మ్యై నమః |<br><br>
+  
+  శుభం దాయినీ శాంతి కారిణీ, భవబంధనమోచనాయ |<br>
+  నమో నమః ||1||<br><br>
+  
+  ప్రసన్నాయ సర్వేశ్వరాయ, ధనదాయినీ లక్ష్మ్యై |<br>
+  నమో నమః ||2||<br><br>
+  
+  అశేష ధనదాయినీ, భక్తావాసాయ లక్ష్మ్యై |<br>
+  నమో నమః ||3||<br><br>
+  
+  ధాన్యాదాయినీ ధాన్యప్రదాయినీ, శరణ్యాయ నమో నమః |<br>
+  నమో నమః ||4||<br><br>
+  
+  ప్రసన్నాయ శాంతాయ, సర్వేశ్వరాయ లక్ష్మ్యై |<br>
+  నమో నమః ||5||<br><br>
+  
+  భక్తప్రియాయ శరణ్యాయ, సర్వపాపనివారణాయ |<br>
+  నమో నమః ||6||<br><br>
+  
+  శక్తిప్రదాయ ధనదాయినీ, నామ సుగ్రహాయ లక్ష్మ్యై |<br>
+  నమో నమః ||7||<br><br>
+  
+  ఓంకారాయ శివాయ, మహాలక్ష్మ్యై నమో నమః ||8||
+</p>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <h2>Mahalakshmi Ashtakam (Meaning in English)</h2>
+<p>
+  Śrī Mahā Lakṣmyai Namaḥ |<br><br>
+  
+  Śubhaṃ Dāyinī Śānti Kāriṇī, Bhavabandhanamocanāya |<br>
+  Namo Namo ||1||<br>
+  <em>(Salutations to Mahalakshmi, the giver of auspiciousness, peace, and liberator from worldly bondage.)</em><br><br>
+  
+  Prasannāya Sarveśvarāya, Dhanadāyinī Lakṣmyai |<br>
+  Namo Namo ||2||<br>
+  <em>(Salutations to the gracious Mahalakshmi, bestower of wealth, the supreme ruler.)</em><br><br>
+  
+  Aśeṣa Dhanadāyinī, Bhaktāvāsāya Lakṣmyai |<br>
+  Namo Namo ||3||<br>
+  <em>(Salutations to the limitless giver of wealth, who dwells in the hearts
+            </div>
+          </div>
+
+          <!-- SONG: Ashtalakshmi Ashtakam -->
+          <div class="song" id="song-ashta">
+            <div class="play-row">
+              <button class="play-btn" onclick="playSong('ashta')">Play</button>
+              <div style="flex:1;">
+                <strong>Ashtalakshmi Ashtakam</strong><br/>
+                <small class="muted">File: <code>assets/audio/ashtalakshmi_ashtakam.mp3</code></small>
+              </div>
+            </div>
+            <audio id="audio-ashta" src="అష్టలక్ష్మి_స్తోత్రం___Ashtalakshmi_Stotram_with_Telugu_Lyrics___NAVRATRI_LAKSHMI_DEVI_BHAKTI_SONGS(256k).mp3" preload="none" controls style="margin-top:10px;"></audio>
+
+            <div class="lyrics">
+              <strong>Telugu (sample lines):</strong>
+              <h2>అష్టలక్ష్మీ ఆష్టకం</h2>
+<p>
+  ఓంకారాయ నమో నమః |<br><br>
+  
+  ఆద్య లక్ష్మ్యై నమో నమః |<br>
+  ధనలక్ష్మ్యై నమో నమో ||1||<br><br>
+  
+  ధాన్యలక్ష్మ్యై నమో నమో |<br>
+  ధనదాయినీ లక్ష్మ్యై నమో నమో ||2||<br><br>
+  
+  విజయలక్ష్మ్యై నమో నమో |<br>
+  సంతానలక్ష్మ్యై నమో నమో ||3||<br><br>
+  
+  సౌభాగ్యలక్ష్మ్యై నమో నమో |<br>
+  విద్యా లక్ష్మ్యై నమో నమో ||4||<br><br>
+  
+  శాంతి లక్ష్మ్యై నమో నమో |<br>
+  అనంత లక్ష్మ్యై నమో నమో ||5||<br><br>
+  
+  మహా లక్ష్మ్యై నమో నమో |<br>
+  ప్రసన్న లక్ష్మ్యై నమో నమో ||6||<br><br>
+  
+  కార్యసిద్ధి లక్ష్మ్యై నమో నమో |<br>
+  ఆరాధ్య లక్ష్మ్యై నమో నమో ||7||<br><br>
+  
+  ఓంకారాయ నమో నమః, అష్టలక్ష్మ్యై నమో నమో ||8||
+</p>
+
+              <strong style="margin-top:8px; display:block;">English (transliteration):</strong>
+              <h2>Ashta Lakshmi Ashtakam (Meaning in English)</h2>
+<p>
+  Oṃkārāya Namo Namo |<br><br>
+  
+  Ādya Lakṣmyai Namo Namo |<br>
+  Dhanalakṣmyai Namo Namo ||1||<br>
+  <em>(Salutations to Adya Lakshmi and Dhana Lakshmi, the giver of wealth.)</em><br><br>
+  
+  Dhānyalakṣmyai Namo Namo |<br>
+  Dhanadāyinī Lakṣmyai Namo Namo ||2||<br>
+  <em>(Salutations to Dhanya Lakshmi and Dhanadāyinī Lakshmi, the givers of grains and prosperity.)</em><br><br>
+  
+  Vijayalakṣmyai Namo Namo |<br>
+  Santānalakṣmyai Namo Namo ||3||<br>
+  <em>(Salutations to Vijaya Lakshmi and Santana Lakshmi, bestowers of victory and progeny.)</em><br><br>
+  
+  Saubhāgya Lakṣmyai Namo Namo |<br>
+  Vidyā Lakṣmyai Namo Namo ||4||<br>
+  <em>(Salutations to Saubhagya Lakshmi and Vidya Lakshmi, givers of good fortune and knowledge.)</em><br><br>
+  
+  Śānti Lakṣmyai Namo Namo |<br>
+  Ananta Lakṣmyai Namo Namo ||5||<br>
+  <em>(Salutations to Shanti Lakshmi and Ananta Lakshmi, bestowers of peace and infinite wealth.)</em><br><br>
+  
+  Mahā Lakṣmyai Namo Namo |<br>
+  Prasanna Lakṣmyai Namo Namo ||6||<br>
+  <em>(Salutations to Mahalakshmi and Prasanna Lakshmi, the supreme and gracious ones.)</em><br><br>
+  
+  Kāryasiddhi Lakṣmyai Namo Namo |<br>
+  Ārādhya Lakṣmyai Namo Namo ||7||<br>
+  <em>(Salutations to Kāryasiddhi Lakshmi and Ārādhya Lakshmi, who fulfill all purposes and are worthy of worship.)</em><br><br>
+  
+  Oṃkārāya Namo Namo, Ashta Lakṣmyai Namo Namo ||8||<br>
+  <em>(Salutations to the eight forms of Lakshmi associated with Oṃkara.)</em>
+</p>
+            </div>
+          </div>
+
+         
+        
+    </section>
+
+     </div>
+</body>
+
+</html>
